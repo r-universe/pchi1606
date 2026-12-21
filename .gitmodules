@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "judgeaudit"]
+	path = judgeaudit
+	url = https://github.com/pchi1606/judgeaudit
